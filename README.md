@@ -174,4 +174,5 @@
 - 2026-12-09 第二轮（例行 4/5）：第 1 步收尾核对完成，核对笔记落仓 docs/step-01-verification.md；正式发布日确认为 2022-12-28（IEEE 802.3 工作组致 ITU-T 公函独立核实），Clause 161 主题、Cor 1/2 影响、COM 3 dB 归属、ERL 各接口参考值、参考通道与夹具、RX 误码/FEC 判据逐项核对并标注剩余存疑；第 1 步关闭。
 - 2026-12-11 第三轮（例行）：第 2 步第一项 Host TX EH@TP1a 完成，落仓 docs/step-02-host-tx-eh.md；EH ≥ 10 mV、主路 PRBS13Q、参考接收机均衡后 PAM4 三眼取最小值、10⁻⁵ 眼缘概率与 ±0.05 UI / σr=0.02 UI 高斯加权窗经公开资料交叉确认，DFE 是否参与、条款/表号逐字对应等 9 项待核已列关闭条件。
 - 2026-12-12 第四轮（例行）：第 2 步第二项 Host TX VEC@TP1a 完成，落仓 docs/step-02-host-tx-vec.md；VEC ≤ 12 dB 经 Keysight/Tektronix 双厂商公开资料交叉确认并有 IEEE 工作组公开表格佐证，单眼 VEC=20log10(AV/EH)、三眼分别计算取最大值（最差眼）、逐 lane 判定，参考接收机含 CTLE+四抽头 DFE（EH 笔记遗留的 DFE 是否参与就此关闭），联合 EQ 选择为 EH 达标约束下最小化 VEC；出版版公式编号、AV 精确窗口、EQ 参数边界等 10 项待核已列关闭条件。
-- 下一步：第 2 步第三项——Host TX TP1a 的 Transition Time，核测量定义、码型、20%–80% 判定与最小时间限值（数值线索待双源核对）。
+- 2026-12-13 第五轮（例行）：第 2 步第三项 Host TX Transition Time@TP1a 完成，落仓 docs/step-02-host-tx-transition-time.md；Short mode 最小上升/下降时间均 ≥ 10 ps、Long mode 均 ≥ 15 ps，经 Keysight/Tektronix 双厂商公开资料交叉确认（IEEE 工作组公开表格支持 120G.3.1.4 与 10 ps 行，Long mode 15 ps 出版版逐字对应待核），主路 PRBS13Q、隔离外电平边沿 000333/333000（Gray-coded 符号标签对应 V−1↔V+1，20%–80% 以 full outer-to-outer swing 为基准；初稿误写相邻内眼跳变，验收发回后已修正），不使用 EH/VEC 的 CTLE+DFE 参考接收机统计眼；Bessel-Thomson 精确带宽、串扰 lane 强制配置等 9 项待核已列关闭条件。
+- 下一步：第 2 步第四项——Host TX TP1a 的 Signaling Rate，核 53.125 GBd、频率容差与测量判据（数值须双源核对）。
